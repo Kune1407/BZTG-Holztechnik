@@ -1,30 +1,28 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="BZTG Holztechnik – individuelle Möbel und präzise Holzverarbeitung.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>BZTG Holztechnik | Willkommen</title>
+    <title>BZTG Holztechnik | Startseite</title>
 
-    <link rel="stylesheet" href="assets/css/style.css">
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
 </head>
-
 <body>
 
 <header class="site-header">
-
     <a class="brand" href="index.html">
         <span class="brand-mark">B</span>
         <span>BZTG <small>HOLZTECHNIK</small></span>
     </a>
 
-    <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
         ☰
     </button>
 
-    <nav class="main-nav" aria-label="Hauptnavigation">
+    <nav class="main-nav">
         <a class="active" href="index.html">Startseite</a>
         <a href="maschinen.html">Maschinenpark</a>
         <a href="fertigung.html">Fertigung</a>
@@ -32,21 +30,16 @@
         <a href="projekte.html">Projekte</a>
         <a class="nav-contact" href="kontakt.html">Kontakt</a>
     </nav>
-
 </header>
 
 <main>
 
-    <!-- Titelbereich -->
     <section class="hero">
-
-        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=2000&q=85"
-             alt="Werkstatt mit Holzbearbeitungsmaschinen">
+        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=2000&q=85" alt="Holzwerkstatt">
 
         <div class="hero-shade"></div>
 
         <div class="hero-content">
-
             <p class="eyebrow">HANDWERK · PRÄZISION · HOLZ</p>
 
             <h1>
@@ -68,68 +61,46 @@
                     Werkstatt entdecken →
                 </a>
             </div>
-
         </div>
 
-        <div class="hero-note">
-            BZTG HOLZTECHNIK <span>·</span> SEIT 1998
-        </div>
-
+        <div class="hero-note">BZTG HOLZTECHNIK · SEIT 1998</div>
     </section>
 
-
-    <!-- Vorstellung der Tischlerei -->
-    <section class="intro section-wrap">
-
+    <section class="section-wrap intro">
         <div>
             <p class="eyebrow">DIE TISCHLEREI</p>
-
-            <h2>
-                Gutes Handwerk<br>
-                beginnt mit <em>einer Idee.</em>
-            </h2>
+            <h2>Gutes Handwerk beginnt mit <em>einer Idee.</em></h2>
         </div>
 
         <div class="intro-copy">
-
             <p class="lead">
                 Wir planen und fertigen Möbel, die zu den Menschen
                 und Räumen passen, für die sie gemacht werden.
             </p>
 
             <p>
-                In unserer fiktiven Tischlerei verbinden wir traditionelles
+                In unserer Tischlerei verbinden wir traditionelles
                 Tischlerhandwerk mit moderner Maschinentechnik.
                 Sorgfältige Materialauswahl, präzise Bearbeitung und
-                eine saubere Oberfläche stehen bei jedem Auftrag
+                hochwertige Oberflächen stehen bei jedem Auftrag
                 im Mittelpunkt.
             </p>
 
             <a class="text-link" href="kontakt.html">
                 Lernen Sie uns kennen →
             </a>
-
         </div>
-
     </section>
 
-
-    <!-- Leistungen -->
     <section class="feature-band">
-
         <div class="feature-image">
-            <img src="https://images.unsplash.com/photo-1601058268499-e52658b8bb88?auto=format&fit=crop&w=1100&q=85"
-                 alt="Bearbeitete Holzoberfläche">
+            <img src="https://images.unsplash.com/photo-1601058268499-e52658b8bb88?auto=format&fit=crop&w=1100&q=85" alt="Holzbearbeitung">
         </div>
 
         <div class="feature-copy">
-
             <p class="eyebrow">VON DER PLANUNG BIS ZUR MONTAGE</p>
 
-            <h2>
-                Ein Ansprechpartner.<br>
-                Viele Möglichkeiten.
-            </h2>
+            <h2>Ein Ansprechpartner. Viele Möglichkeiten.</h2>
 
             <p>
                 Ob passgenaues Einzelmöbel, funktionaler Innenausbau
@@ -140,17 +111,11 @@
             <a class="button button-dark" href="ablauf.html">
                 So arbeiten wir
             </a>
-
         </div>
-
     </section>
 
-
-    <!-- Unsere Leistungen -->
     <section class="section-wrap">
-
         <div class="section-heading">
-
             <div>
                 <p class="eyebrow">UNSERE LEISTUNGEN</p>
                 <h2>Was wir <em>können.</em></h2>
@@ -159,73 +124,53 @@
             <a class="text-link" href="fertigung.html">
                 Alle Verfahren ansehen →
             </a>
-
         </div>
-
 
         <div class="three-cards">
 
             <article class="image-card">
-
-                <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=85"
-                     alt="Holzbearbeitung in einer Werkstatt">
+                <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=85" alt="Holzzuschnitt">
 
                 <div>
                     <span>01 / ZUSCHNITT</span>
                     <h3>Präzise Maße</h3>
-
                     <p>
                         Saubere Zuschnitte bilden die Grundlage
                         für passgenaue Werkstücke.
                     </p>
                 </div>
-
             </article>
 
-
             <article class="image-card">
-
-                <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=85"
-                     alt="Holzoberflächen und Werkmaterial">
+                <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=85" alt="Holzverarbeitung">
 
                 <div>
                     <span>02 / BEARBEITUNG</span>
                     <h3>Form und Funktion</h3>
-
                     <p>
                         Hobeln, Fräsen und Bohren bringen jedes
                         Bauteil in die gewünschte Form.
                     </p>
                 </div>
-
             </article>
 
-
             <article class="image-card">
-
-                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
-                     alt="Wohnraum mit Holzmöbeln">
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Fertige Holzmöbel">
 
                 <div>
                     <span>03 / FERTIGSTELLUNG</span>
                     <h3>Bis ins Detail</h3>
-
                     <p>
                         Schleifen, Kanten und Montage sorgen
                         für ein stimmiges Ergebnis.
                     </p>
                 </div>
-
             </article>
 
         </div>
-
     </section>
 
-
-    <!-- Kennzahlen -->
     <section class="numbers">
-
         <div>
             <strong>9</strong>
             <span>Maschinen im Überblick</span>
@@ -245,58 +190,39 @@
             <strong>1</strong>
             <span>Anspruch: Qualität</span>
         </div>
-
     </section>
 
-
-    <!-- Kontaktaufforderung -->
     <section class="cta section-wrap">
-
         <div>
             <p class="eyebrow">SIE HABEN EINE IDEE?</p>
-
-            <h2>
-                Dann machen wir<br>
-                etwas <em>daraus.</em>
-            </h2>
+            <h2>Dann machen wir etwas <em>daraus.</em></h2>
         </div>
 
         <a class="button button-dark" href="kontakt.html">
             Kontakt aufnehmen →
         </a>
-
     </section>
 
 </main>
 
-
-<!-- Fußzeile -->
 <footer class="site-footer">
-
     <div class="footer-top">
-
         <a class="brand brand-footer" href="index.html">
             <span class="brand-mark">B</span>
             <span>BZTG <small>HOLZTECHNIK</small></span>
         </a>
 
         <p>Holz. Handwerk. Charakter.</p>
-
     </div>
 
     <div class="footer-bottom">
-
-        <span>
-            © 2026 BZTG Holztechnik · Schulprojekt
-        </span>
+        <span>© 2026 BZTG Holztechnik</span>
 
         <div>
             <a href="kontakt.html">Kontakt</a>
             <a href="impressum.html">Impressum</a>
         </div>
-
     </div>
-
 </footer>
 
 </body>
