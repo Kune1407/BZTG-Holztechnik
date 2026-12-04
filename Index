@@ -1,230 +1,302 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="BZTG Holztechnik – Ihre Tischlerei für individuelle Möbel und Innenausbau.">
-    <title>BZTG Holztechnik | Startseite</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="BZTG Holztechnik – individuelle Möbel und präzise Holzverarbeitung.">
+
+    <title>BZTG Holztechnik | Willkommen</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
 </head>
 
 <body>
 
 <header class="site-header">
-    <div class="container header-inner">
 
-        <a class="brand" href="index.html">
-            <span class="brand-mark">BZ</span>
-            <span>
-                BZTG HOLZTECHNIK
-                <small>TISCHLEREI · HANDWERK · PRÄZISION</small>
-            </span>
-        </a>
+    <a class="brand" href="index.html">
+        <span class="brand-mark">B</span>
+        <span>BZTG <small>HOLZTECHNIK</small></span>
+    </a>
 
-        <nav aria-label="Hauptnavigation">
-            <a href="index.html" aria-current="page">Startseite</a>
-            <a href="maschinen.html">Maschinen</a>
-            <a href="fertigung.html">Fertigung</a>
-            <a href="produkte.html">Produkte</a>
-            <a href="kontakt.html">Kontakt</a>
-        </nav>
+    <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false">
+        ☰
+    </button>
 
-    </div>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+        <a class="active" href="index.html">Startseite</a>
+        <a href="maschinen.html">Maschinenpark</a>
+        <a href="fertigung.html">Fertigung</a>
+        <a href="ablauf.html">Produktionsablauf</a>
+        <a href="projekte.html">Projekte</a>
+        <a class="nav-contact" href="kontakt.html">Kontakt</a>
+    </nav>
+
 </header>
 
 <main>
 
     <!-- Titelbereich -->
     <section class="hero">
-        <div class="container hero-content">
 
-            <span class="eyebrow">Handwerk mit Haltung</span>
+        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=2000&q=85"
+             alt="Werkstatt mit Holzbearbeitungsmaschinen">
 
-            <h1>Holz. Ideen.<br>Handwerk.</h1>
+        <div class="hero-shade"></div>
+
+        <div class="hero-content">
+
+            <p class="eyebrow">HANDWERK · PRÄZISION · HOLZ</p>
+
+            <h1>
+                Wir machen aus<br>
+                Holz <em>Lieblingsstücke.</em>
+            </h1>
 
             <p>
-                Wir verbinden traditionelles Tischlerhandwerk mit
-                moderner Fertigungstechnik – für Möbel und Innenausbau,
-                die lange Freude machen.
+                Individuelle Möbel, durchdachte Lösungen und präzise
+                Fertigung – vom ersten Entwurf bis zum letzten Schliff.
             </p>
 
-            <a class="button" href="produkte.html">
-                Unsere Arbeiten entdecken
-            </a>
+            <div class="hero-actions">
+                <a class="button button-light" href="projekte.html">
+                    Unsere Projekte
+                </a>
 
-            <a class="button secondary" href="kontakt.html">
-                Projekt anfragen
-            </a>
-
-        </div>
-    </section>
-
-    <!-- Über uns -->
-    <section class="section">
-        <div class="container split">
-
-            <div>
-                <div class="section-heading">
-                    <span class="eyebrow">Über uns</span>
-
-                    <h2>Aus Leidenschaft für gutes Handwerk</h2>
-
-                    <p>
-                        BZTG Holztechnik ist eine fiktive Tischlerei.
-                        Unser Beispielbetrieb plant und fertigt
-                        individuelle Möbel, passgenaue Einbauten und
-                        ausgewählte Innenausbau-Lösungen.
-                    </p>
-                </div>
-
-                <ul class="check-list">
-                    <li>Persönliche Beratung und sorgfältige Planung</li>
-                    <li>Materialgerechte Verarbeitung von Holz und Holzwerkstoffen</li>
-                    <li>Maschinelle Präzision und handwerkliche Endkontrolle</li>
-                </ul>
-
-                <a class="button" href="kontakt.html">
-                    Kontakt aufnehmen
+                <a class="text-link light-link" href="maschinen.html">
+                    Werkstatt entdecken →
                 </a>
             </div>
 
-            <img
-                src="https://images.unsplash.com/photo-1601058268499-e52658b8bb88?auto=format&fit=crop&w=1000&q=85"
-                alt="Holzwerkstatt mit Werkbank und Werkzeugen"
-            >
-
         </div>
+
+        <div class="hero-note">
+            BZTG HOLZTECHNIK <span>·</span> SEIT 1998
+        </div>
+
     </section>
 
-    <!-- Einblicke -->
-    <section class="section white">
-        <div class="container">
 
-            <div class="section-heading">
-                <span class="eyebrow">Einblicke</span>
+    <!-- Vorstellung der Tischlerei -->
+    <section class="intro section-wrap">
 
-                <h2>Von der Idee bis zum fertigen Möbel</h2>
+        <div>
+            <p class="eyebrow">DIE TISCHLEREI</p>
 
-                <p>
-                    Ein durchdachter Ablauf und passende Maschinen
-                    sorgen für Qualität und Wiederholgenauigkeit.
-                </p>
-            </div>
-
-            <div class="grid">
-
-                <article class="card">
-                    <img
-                        src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80"
-                        alt="Werkzeuge in einer Holzwerkstatt"
-                    >
-
-                    <div class="card-body">
-                        <h3>Moderner Maschinenpark</h3>
-
-                        <p>
-                            Acht zentrale Maschinen unterstützen
-                            die unterschiedlichen Arbeitsschritte.
-                        </p>
-
-                        <a href="maschinen.html">Maschinen ansehen →</a>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <img
-                        src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80"
-                        alt="Holz wird in einer Werkstatt bearbeitet"
-                    >
-
-                    <div class="card-body">
-                        <h3>Präzise Fertigung</h3>
-
-                        <p>
-                            Zuschnitt, Hobeln, Fräsen, Bohren
-                            und Oberflächenbearbeitung.
-                        </p>
-
-                        <a href="fertigung.html">Fertigungsverfahren →</a>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <img
-                        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
-                        alt="Modern eingerichteter Wohnraum mit Holzmöbeln"
-                    >
-
-                    <div class="card-body">
-                        <h3>Individuelle Produkte</h3>
-
-                        <p>
-                            Beispielprojekte zeigen, wie aus Material
-                            und Planung Möbel werden.
-                        </p>
-
-                        <a href="produkte.html">Produkte entdecken →</a>
-                    </div>
-                </article>
-
-            </div>
+            <h2>
+                Gutes Handwerk<br>
+                beginnt mit <em>einer Idee.</em>
+            </h2>
         </div>
+
+        <div class="intro-copy">
+
+            <p class="lead">
+                Wir planen und fertigen Möbel, die zu den Menschen
+                und Räumen passen, für die sie gemacht werden.
+            </p>
+
+            <p>
+                In unserer fiktiven Tischlerei verbinden wir traditionelles
+                Tischlerhandwerk mit moderner Maschinentechnik.
+                Sorgfältige Materialauswahl, präzise Bearbeitung und
+                eine saubere Oberfläche stehen bei jedem Auftrag
+                im Mittelpunkt.
+            </p>
+
+            <a class="text-link" href="kontakt.html">
+                Lernen Sie uns kennen →
+            </a>
+
+        </div>
+
     </section>
 
-    <!-- Zahlen -->
-    <section class="section">
-        <div class="container">
 
-            <div class="section-heading">
-                <h2>Unser Betrieb in Zahlen</h2>
+    <!-- Leistungen -->
+    <section class="feature-band">
 
-                <p>
-                    Die folgenden Angaben sind beispielhafte Werte
-                    für das fiktive Unternehmen.
-                </p>
-            </div>
-
-            <div class="stats">
-
-                <div class="stat">
-                    <strong>8</strong>
-                    <span>Maschinen im vorgestellten Maschinenpark</span>
-                </div>
-
-                <div class="stat">
-                    <strong>5+</strong>
-                    <span>Fertigungsverfahren</span>
-                </div>
-
-                <div class="stat">
-                    <strong>3</strong>
-                    <span>Beispielhafte Referenzprodukte</span>
-                </div>
-
-            </div>
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1601058268499-e52658b8bb88?auto=format&fit=crop&w=1100&q=85"
+                 alt="Bearbeitete Holzoberfläche">
         </div>
+
+        <div class="feature-copy">
+
+            <p class="eyebrow">VON DER PLANUNG BIS ZUR MONTAGE</p>
+
+            <h2>
+                Ein Ansprechpartner.<br>
+                Viele Möglichkeiten.
+            </h2>
+
+            <p>
+                Ob passgenaues Einzelmöbel, funktionaler Innenausbau
+                oder eine individuelle Lösung: Wir begleiten jedes
+                Projekt mit einem klaren Blick für Details.
+            </p>
+
+            <a class="button button-dark" href="ablauf.html">
+                So arbeiten wir
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Unsere Leistungen -->
+    <section class="section-wrap">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">UNSERE LEISTUNGEN</p>
+                <h2>Was wir <em>können.</em></h2>
+            </div>
+
+            <a class="text-link" href="fertigung.html">
+                Alle Verfahren ansehen →
+            </a>
+
+        </div>
+
+
+        <div class="three-cards">
+
+            <article class="image-card">
+
+                <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=85"
+                     alt="Holzbearbeitung in einer Werkstatt">
+
+                <div>
+                    <span>01 / ZUSCHNITT</span>
+                    <h3>Präzise Maße</h3>
+
+                    <p>
+                        Saubere Zuschnitte bilden die Grundlage
+                        für passgenaue Werkstücke.
+                    </p>
+                </div>
+
+            </article>
+
+
+            <article class="image-card">
+
+                <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=85"
+                     alt="Holzoberflächen und Werkmaterial">
+
+                <div>
+                    <span>02 / BEARBEITUNG</span>
+                    <h3>Form und Funktion</h3>
+
+                    <p>
+                        Hobeln, Fräsen und Bohren bringen jedes
+                        Bauteil in die gewünschte Form.
+                    </p>
+                </div>
+
+            </article>
+
+
+            <article class="image-card">
+
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+                     alt="Wohnraum mit Holzmöbeln">
+
+                <div>
+                    <span>03 / FERTIGSTELLUNG</span>
+                    <h3>Bis ins Detail</h3>
+
+                    <p>
+                        Schleifen, Kanten und Montage sorgen
+                        für ein stimmiges Ergebnis.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Kennzahlen -->
+    <section class="numbers">
+
+        <div>
+            <strong>9</strong>
+            <span>Maschinen im Überblick</span>
+        </div>
+
+        <div>
+            <strong>7</strong>
+            <span>Fertigungsverfahren</span>
+        </div>
+
+        <div>
+            <strong>3</strong>
+            <span>Referenzprojekte</span>
+        </div>
+
+        <div>
+            <strong>1</strong>
+            <span>Anspruch: Qualität</span>
+        </div>
+
+    </section>
+
+
+    <!-- Kontaktaufforderung -->
+    <section class="cta section-wrap">
+
+        <div>
+            <p class="eyebrow">SIE HABEN EINE IDEE?</p>
+
+            <h2>
+                Dann machen wir<br>
+                etwas <em>daraus.</em>
+            </h2>
+        </div>
+
+        <a class="button button-dark" href="kontakt.html">
+            Kontakt aufnehmen →
+        </a>
+
     </section>
 
 </main>
 
+
 <!-- Fußzeile -->
 <footer class="site-footer">
-    <div class="container footer-inner">
+
+    <div class="footer-top">
+
+        <a class="brand brand-footer" href="index.html">
+            <span class="brand-mark">B</span>
+            <span>BZTG <small>HOLZTECHNIK</small></span>
+        </a>
+
+        <p>Holz. Handwerk. Charakter.</p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>
+            © 2026 BZTG Holztechnik · Schulprojekt
+        </span>
 
         <div>
-            <strong>BZTG Holztechnik</strong>
-            <p>Fiktiver Tischlereibetrieb für ein Schulprojekt.</p>
-            <p>© 2026 BZTG Holztechnik</p>
-        </div>
-
-        <div class="footer-links">
             <a href="kontakt.html">Kontakt</a>
             <a href="impressum.html">Impressum</a>
-            <a href="maschinen.html">Maschinenpark</a>
         </div>
 
     </div>
+
 </footer>
 
 </body>
